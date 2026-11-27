@@ -164,9 +164,7 @@ The goal of Nexora CRM is to simplify customer relationship management by combin
 
 MERN Stack Developer
 
-- GitHub: Add your GitHub profile
-- LinkedIn: https://linkedin.com/in/mainahmed/
-- Portfolio: https://portfoliomydev.vercel.app
+
 
 ---
 
